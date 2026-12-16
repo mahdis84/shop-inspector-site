@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahdis84.github.io/shop-inspector-site/sitemap.xml
